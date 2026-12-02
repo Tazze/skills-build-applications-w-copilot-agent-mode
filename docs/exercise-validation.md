@@ -31,3 +31,6 @@ These protections guard against accidental or AI-generated changes, such as agen
 4. Intentionally fail each graded step once and confirm its marked feedback comment is replaced rather than duplicated.
 5. To reset a disposable test copy, delete the exercise issue and recreate the repository from the template. Do not manually enable later step workflows in the published template.
 6. Close a pull request without merging and confirm the exercise remains open; then merge a passing pull request and confirm the final review is posted.
+
+
+change to force push
